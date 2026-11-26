@@ -1,0 +1,19 @@
+{
+  "name": "mubuga-tss-vms",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MUBUGA TSS Visitor Management System - full stack monorepo",
+  "scripts": {
+    "postinstall": "npm install --prefix server && npm install --prefix client",
+    "dev": "node scripts/dev.mjs",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "create-admin": "npm --prefix server run create-admin --",
+    "smoke-test": "node server/scripts/api-smoke-test.mjs"
+  },
+  "engines": {
+    "node": ">=18.18"
+  }
+}
